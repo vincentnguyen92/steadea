@@ -1,0 +1,24 @@
+# Secrets and machine-local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+service-account*.json
+CLAUDE.local.md
+.claude/settings.local.json
+# Development artifacts (future foundation)
+node_modules/
+dist/
+build/
+coverage/
+.playwright/
+playwright-report/
+test-results/
+*.log
+.DS_Store
+# Never put real case data or identity documents here
+private-data/
+production-data/
+local-evidence/
